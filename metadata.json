@@ -1,0 +1,5 @@
+{
+  "name": "Jarvis AI",
+  "description": "A futuristic speech-to-speech AI assistant named Jarvis.",
+  "requestFramePermissions": ["microphone"]
+}
